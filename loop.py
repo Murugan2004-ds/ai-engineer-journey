@@ -4,4 +4,6 @@ for i in range(1,6):
 word = ""
 while word !="quit":
     word = input("Type something (or quit):")
-    print("you typed:",word)    
+    print("you typed:",word)
+    
+        
