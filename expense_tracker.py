@@ -24,8 +24,12 @@ while True:
 
     if choice == "1":
         name = input("Enter expense name: ")
-        amount = float(input("Enter expense amount: "))
-        add_expense(name,amount)
+        try:
+            amount = float(input("Enter expense amount: "))
+            add_expense(name,amount)
+        except ValueError:
+            print("Invalid amount")
+              
     elif choice == "2":
         show_expenses()
     elif choice == "3":
